@@ -24,8 +24,7 @@ details
 </details>
 
 ## Sessions
-- [[2025-08-30]]
-- https://github.com/danielmawhirter/tin-curse-of-strahd/wiki/2025%E2%80%9008%E2%80%9030
+- [[2025‐08‐30]]
 
 ## NPCs
 - [[Strahd]]
