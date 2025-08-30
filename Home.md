@@ -9,3 +9,12 @@
 
 ## Sessions
 - [[2025-08-30]]
+
+## NPCs
+- [[Strahd]]
+
+## Locations
+- [[Barovia]]
+
+## Organizations
+- [[Vistani]]
