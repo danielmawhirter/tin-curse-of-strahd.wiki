@@ -12,7 +12,7 @@
 
 ## NPCs
 - [[Strahd]]
-- [[Mother-Dona]]
+- [[Mother Dona]]
 
 ## Locations
 - [[Barovia]]
