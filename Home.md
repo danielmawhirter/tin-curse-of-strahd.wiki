@@ -1,7 +1,7 @@
 # Curse of Strahd
 
 ## Player Characters
-- [Holly (Erin)](https://github.com/danielmawhirter/tin-curse-of-strahd/wiki/PC-%E2%80%90-Holly)
+- [Holly (Erin)](https://github.com/danielmawhirter/tin-curse-of-strahd/wiki/Player_Characters/Holly)
 - ?? (M)
 - ?? (Jackie)
 - ?? (Dylan)
