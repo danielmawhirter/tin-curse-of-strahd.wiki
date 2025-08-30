@@ -1,7 +1,8 @@
 # Curse of Strahd
 
-Holly (Erin)
-?? (M)
-?? (Jackie)
-?? (Dylan)
-?? (Justin)
+## Player Characters
+- Holly (Erin)
+- ?? (M)
+- ?? (Jackie)
+- ?? (Dylan)
+- ?? (Justin)
