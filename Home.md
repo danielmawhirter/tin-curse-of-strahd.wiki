@@ -1,7 +1,7 @@
 # Curse of Strahd
 
 ## Player Characters
-- [Holly (Erin)](Holly)
+- [[Holly]] (Erin)
 - [Sunshine (M)](Sunshine)
 - [Hestia (Jackie)](Hestia)
 - [Elias (Dylan)](Elias)
