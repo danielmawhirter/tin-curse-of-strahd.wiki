@@ -4,23 +4,23 @@
 
 <details>
 <summary>[[Holly]] (Erin)</summary>
-
+![alt](url)
 </details>
 <details>
 <summary>[[Sunshine]] (M)</summary>
-details
+![alt](url)
 </details>
 <details>
 <summary>[[Hestia]] (Jackie)</summary>
-details
+![alt](url)
 </details>
 <details>
 <summary>[[Elias]] (Dylan)</summary>
-details
+![alt](url)
 </details>
 <details>
 <summary>[[Tordek]] Deepstone (Justin)</summary>
-details
+![alt](url)
 </details>
 
 ## Sessions
