@@ -4,7 +4,7 @@
 
 <details>
 <summary>[[Holly]] (Erin)</summary>
-details
+
 </details>
 <details>
 <summary>[[Sunshine]] (M)</summary>
@@ -19,7 +19,7 @@ details
 details
 </details>
 <details>
-<summary>[[Tordek]] (Justin)</summary>
+<summary>[[Tordek]] Deepstone (Justin)</summary>
 details
 </details>
 
