@@ -2,7 +2,7 @@
 
 ## Player Characters
 - [Holly (Erin)](Holly)
-- ?? (M)
+- Sunshine (M)
 - ?? (Jackie)
 - ?? (Dylan)
-- ?? (Justin)
+- Tordek (Justin)
