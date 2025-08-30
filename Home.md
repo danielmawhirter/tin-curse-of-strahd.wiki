@@ -3,7 +3,7 @@
 ## Player Characters
 
 <details>
-<summary>### [[Holly]] (Erin)</summary>
+<summary>[[Holly]] (Erin)</summary>
 details
 </details>
 <details>
