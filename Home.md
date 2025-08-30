@@ -1,3 +1,7 @@
-# Tin - Curse of Strahd
+# Curse of Strahd
 
-
+Holly (Erin)
+?? (M)
+?? (Jackie)
+?? (Dylan)
+?? (Justin)
