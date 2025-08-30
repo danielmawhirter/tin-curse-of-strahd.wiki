@@ -7,7 +7,7 @@
 ![alt](url)
 </details>
 <details>
-<summary>[[Sunshine]] they/them (M)</summary>
+<summary>[[Sunshine]] [they/them] (M)</summary>
 ![alt](url)
 </details>
 <details>
