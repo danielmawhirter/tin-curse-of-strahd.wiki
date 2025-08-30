@@ -2,10 +2,10 @@
 
 ## Player Characters
 - [[Holly]] (Erin)
-- [Sunshine (M)](Sunshine)
-- [Hestia (Jackie)](Hestia)
-- [Elias (Dylan)](Elias)
-- [Tordek (Justin)](Tordek)
+- [[Sunshine]] (M)
+- [[Hestia]] (Jackie)
+- [[Elias]] (Dylan)
+- [[Tordek]] (Justin)
 
 ## Sessions
-- [2025-08-30](2025-08-30)
+- [[2025-08-30]]
