@@ -3,7 +3,7 @@
 ## Player Characters
 
 <details>
-<summary>[[Holly]] - Erin</summary>
+<summary>[[Holly]] [she/her] - Erin</summary>
 ![alt](url)
 </details>
 <details>
@@ -11,15 +11,15 @@
 ![alt](url)
 </details>
 <details>
-<summary>[[Hestia]] - Jackie</summary>
+<summary>[[Hestia]] [she/her] - Jackie</summary>
 <img width="910" alt="hestia" src="https://github.com/user-attachments/assets/5aff0c7b-ef13-4834-8fe3-146bf7b6a3fd" />
 </details>
 <details>
-<summary>[[Elias]] - Dylan</summary>
+<summary>[[Elias]] [he/him] - Dylan</summary>
 <img width="910" alt="elias" src="https://github.com/user-attachments/assets/5bedb5aa-54dd-47a1-8dca-31eee8459139" />
 </details>
 <details>
-<summary>[[Tordek]] Deepstone - Justin</summary>
+<summary>[[Tordek]] Deepstone [he/him] - Justin</summary>
 <img width="910" alt="tordek" src="https://github.com/user-attachments/assets/3a52d154-6f84-4439-8419-862572a82892" />
 </details>
 
