@@ -8,7 +8,8 @@
 </details>
 <details>
 <summary>[[Sunshine]] [they/them] - M</summary>
-![alt](url)
+<img width="910" alt="sunshine" src="https://github.com/user-attachments/assets/c36f68ec-eb94-4ceb-9b47-ce51dd22674b" />
+
 </details>
 <details>
 <summary>[[Hestia]] [she/her] - Jackie</summary>
