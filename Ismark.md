@@ -1,3 +1,4 @@
 - Taken by the Strahd 21 years ago (18-21y/o at the time)
 - Brother of [[Burgomaster]]
 - "Hair the color of bonfire in the summer nights", only to nape of the neck
+- olive skin, beard patchy at best
