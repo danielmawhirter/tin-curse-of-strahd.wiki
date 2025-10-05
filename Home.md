@@ -37,6 +37,10 @@
 - [[Ismark]]
 
 ## Locations
+<details>
+<summary>Map</summary>
+![alt](url)
+</details>
 - [[Barovia]]
 
 ## Organizations
