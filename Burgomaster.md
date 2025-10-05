@@ -1,1 +1,4 @@
-Ireena
+- Ireena
+- Early 40s
+- notable face scars that look like claw marks
+- one arm in brace
