@@ -1,0 +1,1 @@
+Definitely a vampire, attacked inn with brigands who referred to him as My Lord with [[Sheshenka]] in session 10 [[2025‐08‐30]]
