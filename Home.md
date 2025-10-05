@@ -31,6 +31,8 @@
 ## NPCs
 - [[Strahd]]
 - [[Mother Dona]]
+- [[Sheshenka]]
+- [[Geralt]]
 
 ## Locations
 - [[Barovia]]
