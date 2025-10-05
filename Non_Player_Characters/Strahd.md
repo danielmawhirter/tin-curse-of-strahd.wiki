@@ -1,0 +1,5 @@
+- Mortal conquering lord
+- Was wounded by long-forgotten foe
+- [[Vistani]] nursed them back to health, owes them a debt
+- Returned in power, dispatched all who opposed their rule, for hundreds of years
+- 500 years ago, [[Barovia]] became what it is today
