@@ -1,0 +1,3 @@
+- Taken by the Strahd 21 years ago
+- Brother of [[Burgomaster]]
+- "Hair the color of bonfire in the summer nights"
