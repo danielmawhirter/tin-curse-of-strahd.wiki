@@ -39,7 +39,7 @@
 ## Locations
 <details>
 <summary>Map</summary>
-![alt](url)
+<img width="910" alt="map" src="https://github.com/user-attachments/assets/dc4465b0-dd61-4471-96a8-d39ee1df3e48" />
 </details>
 - [[Barovia]]
 
