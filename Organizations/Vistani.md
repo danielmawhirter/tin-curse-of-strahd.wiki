@@ -1,2 +1,3 @@
-- People of the Strahd
+- Favored people of the [[Strahd]]
 - Can come and go from Barovia at will
+- "Mistwalkers"
