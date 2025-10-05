@@ -34,6 +34,7 @@
 - [[Sheshenka]]
 - [[Geralt]]
 - [[Burgomaster]]
+- [[Ismark]]
 
 ## Locations
 - [[Barovia]]
