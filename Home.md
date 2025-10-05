@@ -33,6 +33,7 @@
 - [[Mother Dona]]
 - [[Sheshenka]]
 - [[Geralt]]
+- [[Burgomaster]]
 
 ## Locations
 - [[Barovia]]
