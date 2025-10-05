@@ -1,0 +1,2 @@
+- People of the Strahd
+- Can come and go from Barovia at will
