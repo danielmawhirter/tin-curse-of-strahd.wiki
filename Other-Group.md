@@ -1,0 +1,9 @@
+- Jasper - Farmer - John B
+- Indy - Treasure hunter - Hunter
+- Aschema Nea - Treasure hunter - Thomas
+  - Red skin, little horns
+- Abel - Army medic - Bridger
+- Anke - Paladin - Rachel
+  - Penitent Order
+- Granny Gretel - Retiree - Stephen
+  - Tiefling
